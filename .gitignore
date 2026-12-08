@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Render outputs
+out/
+*.mp4
+
+# Large local video assets & system fonts (re-generated / copied locally)
+public/broll/
+public/fonts/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
