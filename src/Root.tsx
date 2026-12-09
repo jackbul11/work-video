@@ -10,6 +10,14 @@ import { FullPart2 } from "./v65/full/FullPart2";
 import { FullPart3 } from "./v65/full/FullPart3";
 import { FullPart4 } from "./v65/full/FullPart4";
 import { FULL_BEATS } from "./v65/full/fullTiming";
+import { My65Part0 } from "./my65/parts/My65Part0";
+import { My65Part1A } from "./my65/parts/My65Part1A";
+import { My65Part1B } from "./my65/parts/My65Part1B";
+import { My65Part2 } from "./my65/parts/My65Part2";
+import { My65Part3 } from "./my65/parts/My65Part3";
+import { My65Part4 } from "./my65/parts/My65Part4";
+import { MY65_BEATS } from "./my65/data/my65Timing";
+import { themeMy65 } from "./my65/themeMy65";
 import { SAMPLE_DURATION_SEC } from "./data/sample30s";
 import { TOTAL_V2_SEC } from "./data/sample30sV2";
 import { theme } from "./theme";
@@ -89,6 +97,54 @@ export const RemotionRoot: React.FC = () => {
         fps={themeV65.fps}
         width={themeV65.width}
         height={themeV65.height}
+      />
+      <Composition
+        id="My65Part0"
+        component={My65Part0}
+        durationInFrames={MY65_BEATS.part0.duration}
+        fps={themeMy65.fps}
+        width={themeMy65.width}
+        height={themeMy65.height}
+      />
+      <Composition
+        id="My65Part1A"
+        component={My65Part1A}
+        durationInFrames={MY65_BEATS.part1a.duration}
+        fps={themeMy65.fps}
+        width={themeMy65.width}
+        height={themeMy65.height}
+      />
+      <Composition
+        id="My65Part1B"
+        component={My65Part1B}
+        durationInFrames={MY65_BEATS.part1b.duration}
+        fps={themeMy65.fps}
+        width={themeMy65.width}
+        height={themeMy65.height}
+      />
+      <Composition
+        id="My65Part2"
+        component={My65Part2}
+        durationInFrames={MY65_BEATS.part2.duration}
+        fps={themeMy65.fps}
+        width={themeMy65.width}
+        height={themeMy65.height}
+      />
+      <Composition
+        id="My65Part3"
+        component={My65Part3}
+        durationInFrames={MY65_BEATS.part3.duration}
+        fps={themeMy65.fps}
+        width={themeMy65.width}
+        height={themeMy65.height}
+      />
+      <Composition
+        id="My65Part4"
+        component={My65Part4}
+        durationInFrames={MY65_BEATS.part4.duration}
+        fps={themeMy65.fps}
+        width={themeMy65.width}
+        height={themeMy65.height}
       />
     </>
   );

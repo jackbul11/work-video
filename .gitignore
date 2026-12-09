@@ -3,6 +3,8 @@ node_modules/
 
 # Render outputs
 out/
+out-my65/
+build-my65/
 *.mp4
 
 # Large local video assets & system fonts (re-generated / copied locally)
